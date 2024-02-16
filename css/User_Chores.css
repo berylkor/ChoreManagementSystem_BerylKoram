@@ -1,0 +1,208 @@
+@import url("https://fonts.googleapis.com/css?family=Raleway");
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Concert+One&display=swap');
+
+body
+{
+    margin: 0;
+    padding: 0;
+    border: none;
+    outline: none;
+    box-sizing: border-box;
+    font-family: 'Raleway', sans-serif;
+    display: flex;
+}
+
+.sidebar
+{
+    position: sticky;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 240px;
+    height: 100vh;
+    padding: 0 1.7rem;
+    color: white;
+    overflow: hidden;
+    transition: all 0.5s linear;
+    background: rgba(27, 27, 55, 0.929);
+}
+
+.sidebar:hover
+{
+    width: 240px;
+    transition: 0.5s;
+}
+
+.menu
+{
+    margin-top: 100px;
+    height: 88%;
+    position: relative;
+    list-style: none;
+    padding: 0;
+    width: auto;
+}
+
+.menu li
+{
+    padding: 1rem;
+    margin: 8px 0;
+    border-radius: 8px;
+    transition: all 0.5s ease-in-out;
+}
+
+.menu li:hover, .current
+{
+    background: rgba(224, 224, 224, 0.34);
+}
+
+.menu a
+{
+    color: aliceblue;
+    font-size: 14px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.menu a span
+{
+    overflow: hidden;
+    font-weight: 500;
+}
+
+.menu a ion-icon
+{
+    font-size: 1.5rem;
+}
+
+.logout
+{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+.content
+{
+    position: relative;
+    background: rgb(203, 203, 202);
+    width: 100%;
+    padding: 1rem;
+}
+
+.header
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    background: white;
+    border-radius: 10px;
+    padding: 10px 2rem;
+    margin-bottom: 1rem;
+}
+
+.header_title
+{
+    color:rgb(23, 23, 65);
+}
+
+.header_title span
+{
+    font-size: 28px;
+    font-family: 'Pacifico', cursive;
+}
+
+.profile
+{
+    color: rgb(19, 19, 53);
+    display: flex;
+    align-items: center;
+    padding: 4px 12px;
+}
+
+.profile h4
+{
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: all 0.5s ease-out;
+}
+
+.profile h4:hover
+{
+    transform: scale(1.4);
+}
+
+.progress_chore_table
+{
+    background: white;
+    margin-top: 1rem;
+    border-radius: 10px;
+    padding: 2rem;
+}
+
+.title
+{
+    color: rgb(23, 23, 65);
+    padding-bottom: 10px;
+    font-size: 20px;
+}
+
+.progress_chore_content
+{
+    width: 100%;
+}
+
+table
+{
+    width: 100%;
+    text-align: center;
+    border-collapse: collapse;
+
+}
+
+thead
+{
+    background: rgb(38, 38, 85);
+    color: aliceblue;
+}
+
+th
+{
+    padding: 10px;
+    text-align: center;
+}
+
+tbody
+{
+    background: rgb(203, 203, 202);
+}
+
+tr
+{
+    border-bottom: 2px solid white;
+}
+
+td
+{
+    padding: 10px;
+    font-size: 14px;
+    color: rgb(112, 112, 112);
+}
+
+.complete_chore_table
+{
+    background: white;
+    margin-top: 1rem;
+    border-radius: 10px;
+    padding: 2rem;
+}
+
+.complete_chore_content
+{
+    width: 100%;
+}
