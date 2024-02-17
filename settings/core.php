@@ -1,23 +1,21 @@
 <?php
+session_start();
 
 // function to start session
-function startSession($session_variable_name)
+function check_login()
 {
     
-    if (session_start() == PHP_SESSION_NONE)
+    // if (session_start() == PHP_SESSION_NONE)
+    // {
+        // }
+        
+    if (!isset($_SESSION['user_id']))
     {
-        session_start();
-    }
-
-    if (!isset($_SESSION[$session_variable_name]))
-    {
-        header("Location: ../login/login.php");
+        header("Location: ../login/login_view.php");
         die();
     }
 
 }
-
-startSession('user-id');
 
 
 

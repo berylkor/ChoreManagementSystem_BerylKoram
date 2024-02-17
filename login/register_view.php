@@ -85,7 +85,7 @@
                 <input type="password" id="spassword" name="spassword" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" placeholder="Re-enter your password">
             </div>
 
-            <div class="inputs">
+            <div class="inputs exclude">
                 <input type="submit" id="register" name="register" value="Sign Up">
             </div>
             <!-- Link to Login page -->

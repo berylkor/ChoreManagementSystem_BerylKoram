@@ -30,7 +30,7 @@
             </li>
 
             <li>
-                <a href="../admin/Admin_Add_Chores.php">
+                <a href="../admin/chore_control_view.php">
                     <ion-icon name="duplicate"></ion-icon>
                     <span> Add Chores </span>
                 </a>                    

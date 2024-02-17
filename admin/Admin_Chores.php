@@ -11,28 +11,28 @@
         <!-- Admin Side bar with menu -->
         <ul class="menu">
             <li>
-                <a href="Admin_Dashboard.html">
+                <a href="../admin/Admin_Dashboard.php">
                     <ion-icon name="home"></ion-icon>
                     <span> Dashboard </span>
                 </a>                    
             </li>
 
             <li class="current">
-                <a href="Admin_Chores.html">
+                <a href="../admin/Admin_Chores.php">
                     <ion-icon name="calendar"></ion-icon>
                     <span> Manage Chores </span>
                 </a>                    
             </li>
 
             <li>
-                <a href="Admin_Add_Chores.html">
+                <a href="../admin/chore_control_view.php">
                     <ion-icon name="duplicate"></ion-icon>
                     <span> Add Chores </span>
                 </a>                    
             </li>
 
             <li>
-                <a href="Admin_Assign_Chores.html">
+                <a href="../admin/Admin_Assign_Chores.php">
                     <ion-icon name="document-text"></ion-icon>
                     <span> Assign Chores </span>
                 </a>                    
@@ -46,7 +46,7 @@
             </li>
 
             <li class="logout">
-                <a href="Login.html">
+                <a href="../login/logout_view.php">
                     <ion-icon name="log-out-outline"></ion-icon>
                     <span> Log out </span>
                 </a>                    

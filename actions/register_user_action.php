@@ -10,14 +10,13 @@
         $birthday = mysqli_real_escape_string($CON, $_POST['birthday']);
         $pnumber = mysqli_real_escape_string($CON, $_POST['pnumber']);
         $gender = mysqli_real_escape_string($CON, $_POST['gender']);
-        $role = mysqli_real_escape_string($CON, $_POST['role']);
+        $fid = mysqli_real_escape_string($CON, $_POST['role']);
         $password = mysqli_real_escape_string($CON, $_POST['password']);
 
         // encrpyt password to be stored in the database
         $hashpassword = password_hash($password, PASSWORD_DEFAULT);
 
         // insert data into the chores mgl database
-        $fid = mysqli_real_escape_string($CON, $_POST['role']);
         $people_sql = "INSERT INTO people(rid, fid, fname, lname, gender, dob, tel, email, passwd) VALUES (3, '$fid','$firstName','$lastName', '$gender',  '$birthday', '$pnumber', '$email','$hashpassword')";
         
 

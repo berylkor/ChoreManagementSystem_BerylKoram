@@ -19,7 +19,7 @@ body
     top: 0;
     left: 0;
     bottom: 0;
-    width: 240px;
+    width: 48.5px;
     height: 100vh;
     padding: 0 1.7rem;
     color: white;
@@ -50,6 +50,7 @@ body
     margin: 8px 0;
     border-radius: 8px;
     transition: all 0.5s ease-in-out;
+    width: max-content;
 }
 
 .menu li:hover, .current
@@ -265,9 +266,16 @@ label
 
 .add_form_content
 {
-    display: none;
+    /* display: none; */
+    /* display: flex; */
+    position: absolute;
+    text-align: center;
+    bottom: 10%;
+    left: 40%;
+    visibility: hidden;
 }
-
+ 
+/* .open_add_form_content */
 
 /* New additions for popup */
 .popup

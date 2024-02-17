@@ -4,16 +4,16 @@ const incomplete_card = document.getElementById('incomplete_card')
 
 // Redirect to the admin's chore page when any of the cards are clicked
 inprogress_card.addEventListener('click', ()=> {
-    window.location.href = 'Admin_Chores.php';
+    window.location.href = '../admin/Admin_Chores.php';
 }
 );
 
 complete_card.addEventListener('click', ()=> {
-    window.location.href = 'Admin_Chores.php';
+    window.location.href = '../admin/Admin_Chores.php';
 }
 );
 
 incomplete_card.addEventListener('click', ()=> {
-    window.location.href = 'Admin_Chores.php';
+    window.location.href = '../admin/Admin_Chores.php';
 }
 );

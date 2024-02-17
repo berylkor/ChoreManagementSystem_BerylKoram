@@ -1,6 +1,6 @@
 <?php
-
-
+    include "../settings/core.php";
+    check_login();
 
 ?>
 
@@ -11,7 +11,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> Add Chores Page </title>
-    <link rel="stylesheet" type="text/css" href="../css/Admin_Add_Chores.css">
+    <link rel="stylesheet" type="text/css" href="../css/chores_control.css">
 </head>
 <body>
     <!-- Admin Siderbar with menu -->
@@ -32,14 +32,14 @@
             </li>
 
             <li class="current">
-                <a href="../admin/Admin_Add_Chores.php">
+                <a href="../admin/chore_control_view.php">
                     <ion-icon name="duplicate"></ion-icon>
                     <span> Add Chores </span>
                 </a>                    
             </li>
 
             <li>
-                <a href="../admin/Admin_Assign_Chores.php">
+                <a href="../admin/Achore_control_view.php">
                     <ion-icon name="document-text"></ion-icon>
                     <span> Assign Chores </span>
                 </a>                    
@@ -107,10 +107,10 @@
         <!-- Form for adding chores -->
         <div class="add_form_content" id="add_form_content">
             <div class="form_container">
-                <form action="" method="get" class="add_form" id="add_form" name="add_form">
+                <form action="../actions/add_chore_action.php" method="POST" class="add_form" id="add_form" name="add_form" onsubmit="return validateForm()">
                     <div class="chore_input">
                         <label> Add New Chore </label>
-                        <input type="text" class="chore" id="chore" name="chore" placeholder="Enter new chore" required>
+                        <input type="text" class="chore" id="chore" name="chore" placeholder="Enter new chore" pattern="[a-zA-Z]+(['\-][a-zA-Z]+)*" required>
                     </div>
                     <div class="chore_button">
                         <button type="submit" id="submit" name="submit" class="btn" onclick="openPopup()"> Submit </button>
@@ -121,7 +121,7 @@
                             </svg>
                             <h2> Thank You!</h2>
                             <p> Your chore has been added successfully </p>
-                            <button type="button" onclick="closePopup()">Ok</button>
+                            <button type="button" class="btn" onclick="closePopup()">Ok</button>
                         </div>
                     </div> 
                 </form>
@@ -134,7 +134,7 @@
 
 <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
 <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
-<script src="../jsAdd_Chores.js">
+<script src="../js/Add_Chores.js">
     
 </script>
 </html>
