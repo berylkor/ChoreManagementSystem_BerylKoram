@@ -1,5 +1,6 @@
 <?php
     include ('../functions/select_role_fxn.php');
+   
 ?>
 
 <!DOCTYPE html>
@@ -66,7 +67,7 @@
                 <div class="fam_role">
                     <label for="role"> Family Role </label>
                     <select id="role" name="role"> 
-                        <option value="0"> Select </option>
+                        <option value="0"> Select role </option>
                         <?php
                             // function to dynamically create the dropdown
                             createDropDown($familyInfo);  

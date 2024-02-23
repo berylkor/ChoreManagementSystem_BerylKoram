@@ -36,7 +36,7 @@ function validateForm()
     {
         alert("Chore must be filled")
         event.preventDefault();
-    } else if (!/^[a-zA-Z]+(['\-][a-zA-Z]+)?$/.test(chore))
+    } else if (!/^[a-zA-Z]+(['\- ][a-zA-Z]+)?$/.test(chore))
     {
         alert("Please enter a valid chore name")
         event.preventDefault();
