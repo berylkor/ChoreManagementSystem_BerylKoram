@@ -5,12 +5,14 @@
     if (isset($_POST['submit']))
     {
         // collect data from add chores form 
-        $chore = mysqli_real_escape_string($CON, $_POST['chore']); 
+        $chore = mysqli_real_escape_string($CON, $_POST['chore']);
+
         // sql insert statement
         $chore_sql = "INSERT INTO chores(chorename) VALUE ('$chore')";
 
         if (mysqli_query($CON, $chore_sql))
         {
+            // redirect if query worked successfully
             header('Location: ../admin/chore_control_view.php');
         } else 
         {

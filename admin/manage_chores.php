@@ -4,21 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> Admin Chores Management </title>
-    <link rel="stylesheet" type="text/css" href="../css/Admin_Chores.css">
+    <link rel="stylesheet" type="text/css" href="../css/manage_chores.css">
 </head>
 <body>
     <div class="sidebar">
         <!-- Admin Side bar with menu -->
         <ul class="menu">
             <li>
-                <a href="../admin/Admin_Dashboard.php">
+                <a href="../admin/admin_dashboard.php">
                     <ion-icon name="home"></ion-icon>
                     <span> Dashboard </span>
                 </a>                    
             </li>
 
             <li class="current">
-                <a href="../admin/Admin_Chores.php">
+                <a href="../admin/manage_chores.php">
                     <ion-icon name="calendar"></ion-icon>
                     <span> Manage Chores </span>
                 </a>                    
@@ -32,7 +32,7 @@
             </li>
 
             <li>
-                <a href="../admin/Admin_Assign_Chores.php">
+                <a href="../admin/assign_chore_view.php">
                     <ion-icon name="document-text"></ion-icon>
                     <span> Assign Chores </span>
                 </a>                    

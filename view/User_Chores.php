@@ -9,7 +9,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> Chore Management </title>
-    <link rel="stylesheet" href="../css/User_Chores.css">
+    <link rel="stylesheet" href="../css/user_chores.css">
 </head>
 
 <body>
@@ -17,14 +17,14 @@
     <div class="sidebar">
         <ul class="menu">
             <li>
-                <a href="../view/User_Dashboard.php">
+                <a href="../view/user_dashboard.php">
                     <ion-icon name="home"></ion-icon>
                     <span> Dashboard </span>
                 </a>                    
             </li>
 
             <li class="current">
-                <a href="../view/User_Chores.php">
+                <a href="../view/user_chores.php">
                     <ion-icon name="calendar"></ion-icon>
                     <span> Manage Chores </span>
                 </a>                    

@@ -25,7 +25,7 @@
             </li>
 
             <li>
-                <a href="../admin/Admin_Chores.php">
+                <a href="../admin/manage_chores.php">
                     <ion-icon name="calendar"></ion-icon>
                     <span> Manage Chores </span>
                 </a>                    
@@ -39,7 +39,7 @@
             </li>
 
             <li>
-                <a href="../admin/Achore_control_view.php">
+                <a href="../admin/assign_chore_view.php">
                     <ion-icon name="document-text"></ion-icon>
                     <span> Assign Chores </span>
                 </a>                    
@@ -66,10 +66,10 @@
         <div class="header">
             <div class="header_title">
                 <span> Chore Master </span>
-                <h2> Admin Dashboard</h2>
+                <h2> Add Chores </h2>
             </div>
             <div class="profile">
-                <h4> Beryl Koram </h4>                
+                <h4> Beryl Koram </h4>
             </div>
         </div>
 
@@ -80,24 +80,15 @@
                 <table>
                     <thead>
                         <tr>
-                            <!-- <th> Chore ID </th> -->
                             <th> Chore Name </th>
                             <th> Actions </th>
                         </tr>
                     </thead>
                     <tbody>
-                        <!-- <tr>
-                            <td> 123 </td>
-                            <td> Chore 4 </td>
-                            <td> <ion-icon name="create"></ion-icon> / <ion-icon name="trash"></ion-icon> </td>
-                        </tr>
-                        <tr>
-                            <td> 124 </td>
-                            <td> Chore 5 </td>
-                            <td> <ion-icon name="create"></ion-icon> / <ion-icon name="trash"></ion-icon> </td>
-                        </tr> -->
+                        
                         <?php
-                            createAddTable($getChores);
+                            // function to display chore table
+                            createAddTable();
                         ?>
 
                     </tbody>
@@ -141,7 +132,7 @@
 
 <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
 <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
-<script src="../js/Add_Chores.js">
+<script src="../js/add_chores.js">
     
 </script>
 </html>

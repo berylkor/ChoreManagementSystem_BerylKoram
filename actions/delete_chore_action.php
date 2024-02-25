@@ -2,6 +2,7 @@
     include "../actions/get_all_chores_action.php";
     include "../settings/connections.php";
 
+    // check if there is a GET URL 
     if (isset($_SERVER['HTTP']) && $_SERVER['HTTP']==='on')
     {  
         header("Location: ../admin/chore_control_view.php");

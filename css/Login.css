@@ -119,7 +119,7 @@ h2
     font-size: 12px;
 }
 
-.remember > label input 
+.remember > label > input 
 {
     margin-right: 3px;
 }
@@ -148,7 +148,7 @@ h2
     font-weight: 400;
 }
 
-.login
+.register
 {
     font-size: 12px;
     color: azure;
@@ -156,14 +156,14 @@ h2
     margin: 25px 0 5px;
 }
 
-.login p a
+.register > p > a
 {
     color: azure;
     text-decoration: none;
     font-weight: 500;
 }
 
-.login p a:hover
+.register > p > a:hover
 {
     text-decoration: underline;
 }

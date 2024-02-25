@@ -9,7 +9,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> Dashboard </title>
-    <link rel="stylesheet" type="text/css" href="../css/User_Dashboard.css">
+    <link rel="stylesheet" type="text/css" href="../css/user_dashboard.css">
 </head>
 <body>
     <!-- User side bar with menu -->
@@ -118,4 +118,4 @@
 <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
 <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 
-<script src="../js/User_Dashboard.js"></script>
+<script src="../js/user_dashboard.js"></script>

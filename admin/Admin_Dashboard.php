@@ -4,21 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> Admin Dashboard </title>
-    <link rel="stylesheet" type="text/css" href="../css/Admin_Dashboard.css">
+    <link rel="stylesheet" type="text/css" href="../css/admin_dashboard.css">
 </head>
 <body>
     <!-- Admin sidebar with menu -->
     <div class="sidebar">
         <ul class="menu">
             <li class="current">
-                <a href="../admin/Admin_Dashboard.php">
+                <a href="../admin/admin_dashboard.php">
                     <ion-icon name="home"></ion-icon>
                     <span> Dashboard </span>
                 </a>                    
             </li>
 
             <li>
-                <a href="../admin/Admin_Chores.php">
+                <a href="../admin/manage_chores.php">
                     <ion-icon name="calendar"></ion-icon>
                     <span> Manage Chores </span>
                 </a>                    
@@ -32,7 +32,7 @@
             </li>
 
             <li>
-                <a href="../admin/Admin_Assign_Chores.php">
+                <a href="../admin/assign_chores_view.php">
                     <ion-icon name="document-text"></ion-icon>
                     <span> Assign Chores </span>
                 </a>                    
@@ -123,6 +123,7 @@
 <!-- connect to ion icons -->
 <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
 <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+<!-- connect to the javascript -->
 <script src="../js/Admin_Dashboard.js">
    
 </script>

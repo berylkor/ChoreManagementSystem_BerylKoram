@@ -5,15 +5,18 @@
     // displays the assign chores form when assign button is clicked
     assign.addEventListener('click', ()=>
     {
-        assign_form_content.style.display = 'block';
+        assign_form_content.style.visibility = 'visible';
     })
 
-    // hides the assign chores form when submit button is clicked
-    // submit.addEventListener('click', ()=>
-    // {
-    //     assign_form_content.style.display = 'none';
-    // })
+    submit.addEventListener('click', ()=>
+    {
+        if (validateForm())
+        {
+            assign_form_content.style.visibility = 'hidden';  
+        }
+    })
 
+   
     function openPopup()
     {
     popup.classList.add("open-popup");
@@ -22,4 +25,19 @@
     function closePopup()
     {
         popup.classList.remove("open-popup");
+    }
+
+    function validateForm()
+    {
+        let ddate = document.forms['submit']['date'].value;
+        if (ddate == "")
+        {
+            alert("Due Date must be filled");
+            event.preventDefault();
+        }
+        else if (!Date(ddate))
+        {
+            alert("Enter a valid date")
+            event.preventDefault();
+        }
     }
