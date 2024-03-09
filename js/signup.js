@@ -1,17 +1,3 @@
-// const register = document.getElementById('register');
-//     const role = document.getElementById('role');
-//     register.addEventListener('click', () => {
-//     const selectedRole = role.value;
-
-//     // determine wehether a user should be directed to the user or admin pages
-//     if (selectedRole === "1" || selectedRole === "2") {
-//         window.location.href = "Admin_Dashboard.php";
-//     } else if (selectedRole === "3" || selectedRole === "4") {
-//         window.location.href = "User_Dashboard.php";
-//     } else {
-//     }
-
-// });
 
 function validateForm()
 {

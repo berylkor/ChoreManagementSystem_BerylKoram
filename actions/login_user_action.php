@@ -32,7 +32,7 @@ if (isset($_POST['submit']))
             $_SESSION['user_id'] = $userid;
             $_SESSION['role_id'] = $roleid;
             // redirect to the user dashboard
-            header ('Location: ../view/User_Dashboard.php');
+            header ('Location: ../view/user_dashboard_view.php');
 
         }
         else{

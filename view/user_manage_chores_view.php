@@ -17,14 +17,14 @@
     <div class="sidebar">
         <ul class="menu">
             <li>
-                <a href="../view/user_dashboard.php">
+                <a href="../view/user_dashboard_view.php">
                     <ion-icon name="home"></ion-icon>
                     <span> Dashboard </span>
                 </a>                    
             </li>
 
             <li class="current">
-                <a href="../view/user_manage_chores.php">
+                <a href="../view/user_manage_chores_view.php">
                     <ion-icon name="calendar"></ion-icon>
                     <span> Manage Chores </span>
                 </a>                    

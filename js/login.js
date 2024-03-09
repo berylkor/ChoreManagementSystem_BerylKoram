@@ -2,7 +2,7 @@ const submit = document.getElementById('submit')
     
     // Direct to the Dashboard page when submit button is clicked
     submit.addEventListener('click',()=> {
-        window.location.href = "../view/User_Dashboard.php" 
+        window.location.href = "../view/user_dashboard_view.php" 
     })
 
 function validateForm()

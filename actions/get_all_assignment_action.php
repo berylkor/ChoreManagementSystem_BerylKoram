@@ -22,7 +22,7 @@
         global $CON;
         $currrentDate = date('Y-m-d');   
 
-        $inprogress = "SELECT * FROM assignment WHERE sid = 2 AND date_due < '$currrentDate'";
+        $inprogress = "SELECT * FROM assignment WHERE sid = 2 AND date_due > '$currrentDate'";
         $inprogress_sql = mysqli_query($CON, $inprogress);
 
         if($inprogress_sql)
@@ -60,7 +60,7 @@
         global $CON;
         $currrentDate = date('Y-m-d');   
 
-        $complete = "SELECT * FROM assignment WHERE sid = 3 AND date_due > '$currrentDate'";
+        $complete = "SELECT * FROM assignment WHERE sid = 3";
         $complete_sql = mysqli_query($CON, $complete);
 
         if($complete_sql)
@@ -69,7 +69,6 @@
             {
                 $complete_info = mysqli_fetch_all($complete_sql, MYSQLI_ASSOC);
                 return $complete_info;
-
             }
         }
     }
@@ -78,7 +77,7 @@
     {
         global $CON;
     
-        $recent = "SELECT * FROM assignment WHERE sid = 2";
+        $recent = "SELECT * FROM assignment WHERE sid = 2 ORDER BY date_assign DESC LIMIT 3";
         $recent_sql = mysqli_query($CON, $recent);
 
         if($recent_sql)
@@ -87,7 +86,6 @@
             {
                 $recent_info = mysqli_fetch_all($recent_sql, MYSQLI_ASSOC);
                 return $recent_info;
-
             }
         }
     }
