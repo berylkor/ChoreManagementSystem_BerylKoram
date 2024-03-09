@@ -24,7 +24,7 @@
             </li>
 
             <li class="current">
-                <a href="../view/user_chores.php">
+                <a href="../view/user_manage_chores.php">
                     <ion-icon name="calendar"></ion-icon>
                     <span> Manage Chores </span>
                 </a>                    

@@ -20,7 +20,7 @@
 
         $delete_chore_sql = "DELETE FROM Chores WHERE cid = '$end' ";
         $delete_chore_sql = mysqli_query($CON, $delete_chore_sql);
-        // $delete_chore = mysqli_fetch_all($delete_chore_sql, MYSQLI_ASSOC);
+       
         if ($delete_chore_sql)
         {
             header("Location: ../admin/chore_control_view.php");

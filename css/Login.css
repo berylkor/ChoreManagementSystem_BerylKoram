@@ -38,6 +38,7 @@ h1
     font-size: 90px;
     color: rgb(26, 26, 28);
     text-align: center;
+    box-shadow:  0 0 10px;
 }
 
 h2

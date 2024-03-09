@@ -1,19 +1,26 @@
-    const inprogress_card = document.getElementById('inprogress_card')
-    const complete_card = document.getElementById('complete_card')
-    const incomplete_card = document.getElementById('incomplete_card')
+    const all_chores_card = document.getElementById('all_chores_card')
+    const inprogress_chores_card = document.getElementById('inprogress_chores_card')
+    const incomplete_chores_card = document.getElementById('incomplete_chores_card')
+    const complete_chores_card = document.getElementById('complete_chores_card')
 
     // Redirect to the chore management page when any of the cards are clicked
-    inprogress_card.addEventListener('click', ()=> {
-        window.location.href = '../view/User_Chores.php';
+    all_chores_card.addEventListener('click', ()=> {
+        window.location.href = '../view/user_manage_chores.php';
     }
     );
 
-    complete_card.addEventListener('click', ()=> {
-        window.location.href = '../view/User_Chores.php';
+    inprogress_chores_card.addEventListener('click', ()=> {
+        window.location.href = '../view/user_manage_chores.php';
     }
     );
 
-    incomplete_card.addEventListener('click', ()=> {
-        window.location.href = '../view/User_Chores.php';
+
+    incomplete_chores_card.addEventListener('click', ()=> {
+        window.location.href = '../view/user_manage_chores.php';
+    }
+    );
+    
+    complete_chores_card.addEventListener('click', ()=> {
+        window.location.href = '../view/user_manage_chores.php';
     }
     );
