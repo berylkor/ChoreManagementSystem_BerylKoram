@@ -21,7 +21,7 @@ if (isset($_POST['submit']))
 
         $email = $row['email'];
         $hashpasswd = $row['passwd'];
-        $roleid = $row['fid'];
+        $roleid = $row['rid'];
         $userid = $row['pid'];
         // verify the password
         $isokay = password_verify($password, $hashpasswd);
@@ -31,8 +31,20 @@ if (isset($_POST['submit']))
             // set session variables
             $_SESSION['user_id'] = $userid;
             $_SESSION['role_id'] = $roleid;
-            // redirect to the user dashboard
-            header ('Location: ../view/user_dashboard_view.php');
+
+            echo $_SESSION['role_id'];
+            // if statement to redirect to the appropriate dashboard
+            if ($_SESSION['role_id']  == 1 || $_SESSION['role_id']  == 2)
+            {
+
+                header ('Location: ../admin/admin_dashboard.php');
+                exit();
+            }
+            else
+            {
+                header ('Location: ../view/user_dashboard_view.php');
+                exit();
+            }
 
         }
         else{

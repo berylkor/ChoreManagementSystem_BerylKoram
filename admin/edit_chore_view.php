@@ -2,6 +2,12 @@
     include "../settings/core.php";
     include "../actions/get_a_chore_action.php";
     check_login();
+    // redirect standard users from admin page
+    $getRole = checkRole();
+    if ($getRole != 1 && $getRole !=2)
+    {
+        header('Location:../view/user_dashboard_view.php');
+    }
 
     if (isset($_SERVER['HTTP']) && $_SERVER['HTTP']==='on')
     {  

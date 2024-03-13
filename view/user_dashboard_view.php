@@ -11,6 +11,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> Dashboard </title>
     <link rel="stylesheet" type="text/css" href="../css/user_dashboard.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
 </head>
 <body>
     <!-- User side bar with menu -->
@@ -81,7 +82,7 @@
 
                 <div class="chores_card">
                     <div class="card_inner">
-                        <p class="main_text" id="progress_chores_card"> In progress </p>
+                        <p class="main_text" id="inprogress_chores_card"> In progress </p>
                         <a href="../view/user_manage_chores_view.php" class="icons">
                             <box-icon name='user-minus' color='#f8a71a'></box-icon>
                         </a>

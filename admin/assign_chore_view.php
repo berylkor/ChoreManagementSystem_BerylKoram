@@ -2,6 +2,12 @@
     include "../settings/core.php";
     include "../functions/get_all_assignment_fxn.php";
     check_login();
+    // redirect standard users from admin page
+    $getRole = checkRole();
+    if ($getRole != 1 && $getRole !=2)
+    {
+        header('Location:../view/user_dashboard_view.php');
+    }
 ?>
 
 <!DOCTYPE html>
@@ -18,7 +24,7 @@
     <div class="sidebar">
         <ul class="menu">
             <li>
-                <a href="../admin/Admin_Dashboard.php">
+                <a href="../admin/admin_dashboard.php">
                     <ion-icon name="home"></ion-icon>
                     <span> Dashboard </span>
                 </a>                    

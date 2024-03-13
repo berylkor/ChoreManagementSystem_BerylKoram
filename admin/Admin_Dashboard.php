@@ -1,3 +1,15 @@
+<?php
+ include "../settings/core.php";
+ include "../functions/dashboard_fxn.php";
+ check_login();
+// redirect standard users from admin page
+ $getRole = checkRole();
+    if ($getRole != 1 && $getRole != 2)
+    {
+        header('Location:../view/user_dashboard_view.php');
+    }
+?>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -32,7 +44,7 @@
             </li>
 
             <li>
-                <a href="../admin/assign_chores_view.php">
+                <a href="../admin/assign_chore_view.php">
                     <ion-icon name="document-text"></ion-icon>
                     <span> Assign Chores </span>
                 </a>                    
@@ -67,56 +79,81 @@
         </div>
 
         <!-- Chore Statistics cards (in progress, complete, incomplete) -->
-        <div class="card_boxes">
-            <h3 class="title"> Chore statistics </h3>
-            <div class="cards" id="inprogress_card">
-                <div class="inprogress_card">
-                    <div class="in">
-                        <span class="icon1">
-                            <ion-icon name="timer"></ion-icon>
-                        </span>
-                    </div>
-                    <div class="in_text">
-                        In Progress
-                    </div>
-                    <span class="number">
-                        5
-                    </span>
-                </div>  
+        <div class="main_container">
+
+            <div class="main_title">
+                <h1> Chore Statistics </h1>
             </div>
 
-            <div class="cards" id="complete_card">
-                <div class="complete_card">
-                    <div class="in">
-                        <span class="icon2">
-                            <ion-icon name="checkmark-done-circle"></ion-icon>
-                        </span>
+            <div class="main_cards">
+                <div class="chores_card">
+                    <div class="card_inner">
+                        <p class="main_text" id="all_chores_card"> All Chores </p>
+                        <a href="../view/user_manage_chores_view.php" class="icons">
+                            <box-icon name='spreadsheet' color='#246dec'></box-icon>
+                        </a>
                     </div>
-                    <div class="in_text">
-                        Complete
-                    </div>
-                    <span class="number">
-                        6
-                    </span>
-                </div>  
-            </div>
+                    <!-- <span class="chore_count"> 6 </span> -->
+                    <?php
+                        displayAll();
+                    ?>
+                </div>
 
-            <div class="cards" id="incomplete_card">
-                <div class="incomplete_card">
-                    <div class="in">
-                        <span class="icon2">
-                            <ion-icon name="close-circle"></ion-icon>
-                        </span>
+                <div class="chores_card">
+                    <div class="card_inner">
+                        <p class="main_text" id="progress_chores_card"> In progress </p>
+                        <a href="../view/user_manage_chores_view.php" class="icons">
+                            <box-icon name='user-minus' color='#f8a71a'></box-icon>
+                        </a>
                     </div>
-                    <div class="in_text">
-                        In Complete
+                    <!-- <span class="chore_count"> 6 </span> -->
+                    <?php
+                        displayInprogress();
+                    ?>
+                </div>
+
+                <div class="chores_card">
+                    <div class="card_inner">
+                        <p class="main_text" id="incomplete_chores_card"> Incomplete </p>
+                        <a href="../view/user_manage_chores_view.php" class="icons">
+                            <box-icon name='user-x' color='#cc3c43'></box-icon>
+                        </a>
                     </div>
-                    <span class="number">
-                        8
-                    </span>
-                </div>  
+                    <!-- <span class="chore_count"> 6 </span> -->
+                    <?php
+                        displayIncomplete();
+                    ?>
+                </div>
+
+                <div class="chores_card">
+                    <div class="card_inner">
+                        <p class="main_text" id="complete_chores_card"> Complete </p>
+                        <a href="../view/user_manage_chores_view.php" class="icons">
+                            <box-icon name='user-check' color='#367952'></box-icon>
+                        </a>
+                    </div>
+                    <!-- <span class="chore_count"> 6 </span> -->
+                    <?php
+                        displayComplete();
+                    ?>
+                </div>
             </div>
         </div>
+
+        <div class="list_container">
+            <div class="list_title">
+                <h2> Recently Assigned Chores </h2>
+                <a href="#"> View Assigned Chores </a>
+            </div>
+            <div class="main_list">
+                <div class="list_item">
+                        <?php
+                            displayRecent();
+                        ?>
+                </div>
+            </div>
+        </div>
+
     </div>
     
 </body>

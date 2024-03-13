@@ -5,22 +5,22 @@
 
     // Redirect to the chore management page when any of the cards are clicked
     all_chores_card.addEventListener('click', ()=> {
-        window.location.href = '../view/user_manage_chores.php';
+        window.location.href = '../view/user_manage_chores_view.php';
     }
     );
 
     inprogress_chores_card.addEventListener('click', ()=> {
-        window.location.href = '../view/user_manage_chores.php';
+        window.location.href = '../view/user_manage_chores_view.php';
     }
     );
 
 
     incomplete_chores_card.addEventListener('click', ()=> {
-        window.location.href = '../view/user_manage_chores.php';
+        window.location.href = '../view/user_manage_chores_view.php';
     }
     );
     
     complete_chores_card.addEventListener('click', ()=> {
-        window.location.href = '../view/user_manage_chores.php';
+        window.location.href = '../view/user_manage_chores_view.php';
     }
     );

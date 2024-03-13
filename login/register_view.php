@@ -8,7 +8,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> Sign up Page </title>
-    <link rel="stylesheet" href="../css/signup.css"> 
+    <link rel="stylesheet" href="../css/register.css"> 
 </head>
 
 <body>
@@ -20,8 +20,9 @@
     <!-- Sign up Form -->
     <section class="content">    
         <h2> Register </h2>  
-        <form action="../actions/register_user_action.php" method="POST" onsubmit="return validateForm()" id="Register">
-            <!-- First Name Entry -->
+        <!-- <form action="../actions/register_user_action.php" method="POST" onsubmit="return validateForm()" id="Register"> -->
+        <form onclick="return validateForm()" id="Register"> 
+        <!-- First Name Entry -->
             <div class="inputs">
                 <label for="fname"> First Name </label>
                 <input type="text" id="fname" name="fname" placeholder="Enter your First Name" pattern="[a-zA-Z]+([ '-][a-zA-Z]+)*" required>
@@ -93,7 +94,7 @@
             </div>
 
             <div class="inputs exclude">
-                <input type="submit" id="register" name="register" value="Sign Up">
+                <input type="button" id="register" name="register" value="Sign Up">
             </div>
             <!-- Link to Login page -->
             <div class="login">
@@ -107,6 +108,6 @@
     
 </body>
 
-<script src="../js/signup.js"></script>
+<script src="../js/register.js"></script>
 
 </html>

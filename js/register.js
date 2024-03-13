@@ -77,4 +77,15 @@ function validateForm()
         alert("Password does not match")
         event.preventDefault();
     }
+
+    userRegister();
+}
+
+function userRegister()
+{
+    const xhttp = new XMLHttpRequest();
+
+    xhttp.open("POST", "../actions/register_user_action.php", true);
+
+    xhttp.send("key=sent");
 }
